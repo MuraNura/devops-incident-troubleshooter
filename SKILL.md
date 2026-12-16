@@ -145,3 +145,16 @@ Use this structure for every incident:
 ## Success Criteria
 
 A successful investigation should produce an actionable troubleshooting plan, a clearly explained root cause when evidence supports it, safe remediation steps, and a way to verify the outcome.
+
+
+## Diagnostic Quality and Safety Improvements
+
+- Prioritize the three to five most relevant diagnostic checks before presenting optional investigation steps.
+- Organize commands into three categories: Read-only, Configuration changes, and Infrastructure changes.
+- Clearly explain the purpose and expected result of each command.
+- Never recommend permission changes or resource creation as the first troubleshooting action.
+- Explain the risks of Terraform backend reconfiguration and state migration.
+- Avoid repeating the same recommendation in multiple sections.
+- Present the most likely root cause first, but distinguish assumptions from confirmed evidence.
+- Keep the final incident report concise, actionable, and technically accurate.
+
